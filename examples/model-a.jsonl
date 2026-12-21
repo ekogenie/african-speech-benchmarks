@@ -1,0 +1,16 @@
+{"id":"read-en","hypothesis":"Passengers for Ibadan should board at gate three.","latency_ms":420}
+{"id":"read-pcm","hypothesis":"Dem go open di bridge on Monday.","latency_ms":385}
+{"id":"read-ig","hypothesis":"Ụlọ ọgwụ ọhụrụ ahụ dị n'akụkụ ahịa.","latency_ms":510}
+{"id":"read-yo","hypothesis":"Ọkọ̀ ojú irin yóò dé ní aago mẹ́jọ.","latency_ms":605}
+{"id":"free-en","hypothesis":"Oh, wait, I left my umbrella in the keke.","latency_ms":640}
+{"id":"free-pcm","hypothesis":"Abeg, wait small, I still dey find my slippers.","latency_ms":523}
+{"id":"free-ig","hypothesis":"Chere, m chefuru akpa m n'ụlọ.","latency_ms":485}
+{"id":"free-yo","hypothesis":"À, mo ṣẹ̀ṣẹ̀ rántí pé mo fi kọ́kọ́rọ́ sílé.","latency_ms":615}
+{"id":"turn-en","hypothesis":"At the junction.","latency_ms":185}
+{"id":"turn-pcm","hypothesis":"E never reach.","latency_ms":160}
+{"id":"turn-ig","hypothesis":"Ọ dị mma.","latency_ms":205}
+{"id":"turn-yo","hypothesis":"Ó ti lọ.","latency_ms":170}
+{"id":"mix-en","hypothesis":"The food is ready, ẹ wá jẹun.","latency_ms":558}
+{"id":"mix-pcm","hypothesis":"I don reach o. Where are you?","latency_ms":723}
+{"id":"mix-ig","hypothesis":"Aga m abịa after lunch.","latency_ms":591}
+{"id":"mix-yo","hypothesis":"Bí o bá dé, call me kí n lè ṣí ilẹ̀kùn.","latency_ms":942}

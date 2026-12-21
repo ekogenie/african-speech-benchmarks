@@ -1,0 +1,16 @@
+{"id":"read-en","language":"en-NG","category":"scripted","reference":"Passengers for Ibadan should board at gate three.","country":"NG","reference_source":"illustrative"}
+{"id":"read-pcm","language":"pcm","category":"scripted","reference":"Dem go open di new bridge on Monday.","country":"NG","reference_source":"illustrative"}
+{"id":"read-ig","language":"ig","category":"scripted","reference":"Ụlọ ọgwụ ọhụrụ ahụ dị n'akụkụ ahịa.","country":"NG","reference_source":"illustrative"}
+{"id":"read-yo","language":"yo","category":"scripted","reference":"Ọkọ̀ ojú irin yóò dé ní aago mẹ́sàn-án.","country":"NG","reference_source":"illustrative"}
+{"id":"free-en","language":"en-NG","category":"spontaneous","reference":"Oh, wait, I left my umbrella in the keke.","country":"NG","reference_source":"illustrative"}
+{"id":"free-pcm","language":"pcm","category":"spontaneous","reference":"Abeg, wait small, I still dey find my slippers.","country":"NG","reference_source":"illustrative"}
+{"id":"free-ig","language":"ig","category":"spontaneous","reference":"Chere, chere, m chefuru akpa m n'ụlọ.","country":"NG","reference_source":"illustrative"}
+{"id":"free-yo","language":"yo","category":"spontaneous","reference":"À, mo ṣẹ̀ṣẹ̀ rántí pé mo fi kọ́kọ́rọ́ sílé.","country":"NG","reference_source":"illustrative"}
+{"id":"turn-en","language":"en-NG","category":"isolated","reference":"At the junction.","country":"NG","reference_source":"illustrative"}
+{"id":"turn-pcm","language":"pcm","category":"isolated","reference":"E never reach.","country":"NG","reference_source":"illustrative"}
+{"id":"turn-ig","language":"ig","category":"isolated","reference":"Ọ dị mma.","country":"NG","reference_source":"illustrative"}
+{"id":"turn-yo","language":"yo","category":"isolated","reference":"Ó ti dé.","country":"NG","reference_source":"illustrative"}
+{"id":"mix-en","language":"en-NG","category":"code-switching","reference":"The food is ready, ẹ wá jẹun.","languages":["en-NG","yo"],"switches":["ẹ wá jẹun"],"country":"NG","reference_source":"illustrative"}
+{"id":"mix-pcm","language":"pcm","category":"code-switching","reference":"I don reach o. Kedụ ebe ị nọ?","languages":["pcm","ig"],"switches":["Kedụ ebe ị nọ"],"country":"NG","reference_source":"illustrative"}
+{"id":"mix-ig","language":"ig","category":"code-switching","reference":"Aga m abịa after lunch.","languages":["ig","en-NG"],"switches":["after lunch"],"country":"NG","reference_source":"illustrative"}
+{"id":"mix-yo","language":"yo","category":"code-switching","reference":"Bí o bá dé, call me kí n lè ṣí ilẹ̀kùn.","languages":["yo","en-NG"],"switches":["call me"],"country":"NG","reference_source":"illustrative"}

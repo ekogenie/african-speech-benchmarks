@@ -1,0 +1,8 @@
+{"id":"call-01","system":"Cascade","speech_end_ms":2250,"reply_start_ms":3150}
+{"id":"call-01","system":"Native","speech_end_ms":2250,"reply_start_ms":3010}
+{"id":"call-02","system":"Cascade","speech_end_ms":4630,"reply_start_ms":5780}
+{"id":"call-02","system":"Native","speech_end_ms":4630,"reply_start_ms":6020}
+{"id":"call-03","system":"Cascade","speech_end_ms":3780,"reply_start_ms":null}
+{"id":"call-03","system":"Native","speech_end_ms":3780,"reply_start_ms":4420}
+{"id":"call-04","system":"Cascade","speech_end_ms":5840,"reply_start_ms":6830}
+{"id":"call-04","system":"Native","speech_end_ms":5840,"reply_start_ms":6970}
